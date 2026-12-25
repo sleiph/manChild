@@ -142,3 +142,4 @@ Se mudar algo em `config/pet.php`, o `config:cache` acima já aplica o novo valo
   - Cagar
   - Dormir
   - Morrer
+  - procurar emprego
